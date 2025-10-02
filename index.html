@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset ="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <title>MOVIE DATABASE SEARCH</title>
+        <link rel="icon" type="image/png" href="images/title.png">
+    </head>
+
+    <body class="weather_in_place">
+            <section class="search_section">
+                <header class="name_title">
+                    <h1>Movie Database Search</h1>
+                </header>
+                <div class="search_bar">
+                     <input type="text" id="searchQuery" placeholder="Search for a movie...">
+                     <button id="searchButton" style="vertical-align:middle">
+                        <span>Search </span>
+                    </button>
+                </div>
+            </section>
+            <section class="results_section">
+                <div id="results" class="results"></div>
+                <div id="message" class=""></div>
+            </section>
+
+            <script type="module" src="search.js"></script>
+    </body>
